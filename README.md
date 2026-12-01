@@ -53,6 +53,28 @@ Created the following visualizations:
 ### 5. COVID-19 Impact Analysis
 Compared unemployment rates before and during the initial COVID-19 period to understand changes in unemployment.
 
+
+## 📊 Project Visualizations
+
+### 1. Unemployment Rate Over Time
+![Unemployment Rate](unemplyement%20rate%20.png)
+
+### 2. Average Unemployment Rate by Region
+![Average Unemployment](average%20unempoyement%20rate%20.png)
+
+### 3. Rural vs Urban Unemployment
+![Rural vs Urban](rural%20vs%20urban%20uneployement%20rate%20.png)
+
+### 4. Top 10 Regions with Highest Unemployment
+![Top 10 Regions](top%2010%20region%20with%20higest%20unemployement%20.png)
+
+### 5. COVID-19 Impact on Unemployment
+![COVID Impact](impact%20of%20covid-19%20.png)
+
+### 6. Before and During COVID-19 Comparison
+![COVID Comparison](before%20and%20during%20covids-19.png)
+
+
 ## 📈 Key Findings
 - Urban areas recorded higher average unemployment than rural areas in the first dataset.
 - Puducherry recorded the highest individual unemployment rate in April 2020.
